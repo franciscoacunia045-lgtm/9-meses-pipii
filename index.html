@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felices 9 Meses, Pipi 🐧</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="decor-layer" id="decorLayer" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero-card">
+      <div class="penguin-wrap" aria-label="Pingüino decorativo">
+        <svg class="penguin" viewBox="0 0 180 200" role="img" aria-label="Ilustración de un pingüino">
+          <ellipse cx="90" cy="186" rx="46" ry="8" fill="rgba(26, 54, 93, 0.14)" />
+          <ellipse cx="68" cy="176" rx="16" ry="7" fill="#f4a261" />
+          <ellipse cx="112" cy="176" rx="16" ry="7" fill="#f4a261" />
+          <path d="M40 105 C18 122, 22 152, 46 154 Z" fill="#1e293b" />
+          <path d="M140 105 C162 122, 158 152, 134 154 Z" fill="#1e293b" />
+          <ellipse cx="90" cy="116" rx="52" ry="64" fill="#1e293b" />
+          <ellipse cx="90" cy="126" rx="36" ry="48" fill="#f8fafc" />
+          <path d="M52 84 Q90 104 128 84 L124 102 Q90 118 56 102 Z" fill="#7dd3fc" />
+          <rect x="104" y="96" width="14" height="32" rx="6" fill="#38bdf8" />
+          <circle cx="72" cy="70" r="6" fill="#0f172a" />
+          <circle cx="108" cy="70" r="6" fill="#0f172a" />
+          <circle cx="74" cy="68" r="2.2" fill="#ffffff" />
+          <circle cx="110" cy="68" r="2.2" fill="#ffffff" />
+          <ellipse cx="61" cy="80" rx="7" ry="4.5" fill="#fda4af" opacity="0.75" />
+          <ellipse cx="119" cy="80" rx="7" ry="4.5" fill="#fda4af" opacity="0.75" />
+          <polygon points="82,78 98,78 90,92" fill="#f4a261" />
+        </svg>
+      </div>
+      <p class="eyebrow">9 meses juntos · a la distancia, pero siempre cerca</p>
+      <h1>Felices 9 meses, Pipi</h1>
+      <p class="subtitle">Una obra que empezó con un día, pero que no tiene final.</p>
+      <a href="#carta" class="btn-primary">Leer la carta</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Frase destacada -->
+    <section class="quote-banner reveal">
+      <blockquote>
+        "La verdad es al final la regala el corazon no viene un manual de ninguna relación, al parecer hay una luz en el túnel de la vida, en la mía fuiste vos salvandome la mia"
+      </blockquote>
+      <span class="quote-author">— Fran 💙</span>
+    </section>
+
+    <!-- Galería oculta (flip cards simétricas) -->
+    <section class="gallery-section reveal" id="fotos">
+      <div class="section-head">
+        <h2>Nuestros momentos</h2>
+        <p>Tocá cada tarjeta para descubrir la foto y su frase.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button type="button" class="flip-card" aria-pressed="false" aria-label="Revelar recuerdo 1">
+          <span class="flip-inner">
+            <span class="flip-front">
+              <span class="front-penguin">🐧</span>
+              <span class="front-title">Recuerdo 1</span>
+              <span class="front-hint">Tocar para revelar</span>
+            </span>
+            <span class="flip-back">
+              <span class="img-box">
+                <img src="imgs/IMG-20260724-WA0013.jpg" alt="Nosotros recostados en el pasto" class="rotate-fix" />
+              </span>
+              <span class="caption">"Te digo que este mundo se merece tu paz"</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card" aria-pressed="false" aria-label="Revelar recuerdo 2">
+          <span class="flip-inner">
+            <span class="flip-front">
+              <span class="front-penguin">🐧</span>
+              <span class="front-title">Recuerdo 2</span>
+              <span class="front-hint">Tocar para revelar</span>
+            </span>
+            <span class="flip-back">
+              <span class="img-box">
+                <img src="imgs/IMG-20260830-WA0003.jpg" alt="Nosotros mirándonos de cerca" />
+              </span>
+              <span class="caption">"Con vos hasta el fin del mundo"</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card" aria-pressed="false" aria-label="Revelar recuerdo 3">
+          <span class="flip-inner">
+            <span class="flip-front">
+              <span class="front-penguin">💙</span>
+              <span class="front-title">Recuerdo 3</span>
+              <span class="front-hint">Tocar para revelar</span>
+            </span>
+            <span class="flip-back">
+              <span class="img-box">
+                <img src="imgs/IMG-20261113-WA0045.jpg" alt="Pipi sonriendo" />
+              </span>
+              <span class="caption">"Mi persona favorita"</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card card-row2-left" aria-pressed="false" aria-label="Revelar recuerdo 4">
+          <span class="flip-inner">
+            <span class="flip-front">
+              <span class="front-penguin">🐧</span>
+              <span class="front-title">Recuerdo 4</span>
+              <span class="front-hint">Tocar para revelar</span>
+            </span>
+            <span class="flip-back">
+              <span class="img-box">
+                <img src="imgs/IMG-20261219-WA0034.jpg" alt="Dándote un beso en la mejilla" />
+              </span>
+              <span class="caption">"Hay superpoderes que no conocemos, solo se despliegan cuando estas amando"</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card card-row2-right" aria-pressed="false" aria-label="Revelar recuerdo 5">
+          <span class="flip-inner">
+            <span class="flip-front">
+              <span class="front-penguin">🐧</span>
+              <span class="front-title">Recuerdo 5</span>
+              <span class="front-hint">Tocar para revelar</span>
+            </span>
+            <span class="flip-back">
+              <span class="img-box">
+                <img src="imgs/IMG-20261219-WA0033.jpg" alt="Juntos sonriendo" />
+              </span>
+              <span class="caption">"Sos el amor de mi vida"</span>
+            </span>
+          </span>
+        </button>
+      </div>
+
+      <div class="gallery-actions">
+        <button type="button" class="btn-secondary" id="revealAllBtn">Revelar todos</button>
+        <button type="button" class="btn-ghost" id="hideAllBtn">Ocultar todos</button>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="letter-section reveal" id="carta">
+      <div class="paper">
+        <div class="paper-badge">🐧 Carta de los 9 meses</div>
+        <h2>Felices 9 meses pipii</h2>
+        <p>
+          Fueron 9 meses en donde la felicidad fue la principal testigo de nuestra obra, esa obra que se llama vida, la cual tiene día de inicio, pero estoy convencido de que no va a tener final.
+        </p>
+        <p>
+          Me encantaría poder abrazarte y llenarte de besos, pero está vez tocó a la distancia. Quiero agradecerte por elegirme, por apoyarme en todo y por hacerme sentir especial en un mundo donde nunca antes lo había sentido.
+        </p>
+        <p>
+          Yo se que lo nuestro no fue una simple coincidencia, lo nuestro fue el destino; el destino que escribió nuestro principio y nos dio el resto del cuaderno en blanco para que nunca paremos de escribir nuestra historia.
+        </p>
+        <p>
+          Sos mí todo, la persona que elijo para pasar el resto de mis días, a quien quiero acompañar y por quien quiero sentirme orgulloso al ver cumplir sus logros.
+        </p>
+        <p>
+          Vos, vos, vos y vos, tengo pensado estar ahí siempre, no importa cuando, donde o como, voy a estar para vos.
+        </p>
+        <p>
+          Sigamos coleccionando momentos, sigamos construyendo juntos una vida.
+        </p>
+        <p>
+          Por qué nunca falte el amor, por tu próxima recibida, por nuestra casita, por viajar mucho, por ser muy felices, por nuestra familia, por nosotros, por toda una vida juntos.
+        </p>
+        <p class="closing">
+          Te amo hasta el infinito ida y vuelta 9 millones de veces mí churrinchito.<br />
+          <strong>Fran 💙</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- Para mi pipi -->
+    <section class="writing-section reveal" id="escrito">
+      <div class="writing-card">
+        <h3>Para mi pipi</h3>
+        <p>
+          Las lágrimas inundaron mis ojos, borroneando mi visión, pero dejándome ver con claridad que esas lágrimas representaban lo que me provocás; un tsunami de emociones que me genera tanta felicidad que termina expulsando gotas que acarician mi rostro mientras susurran "No necesito nada más".
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho con amor para Pipi · 9 meses 🐧💙❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
